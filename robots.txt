@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kaurichwonjae-dev.github.io/india-cricket-workload-index/sitemap.xml
