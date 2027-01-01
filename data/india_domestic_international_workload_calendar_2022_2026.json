@@ -1,0 +1,66 @@
+{
+  "dataset_id": "india_domestic_international_workload_calendar_2022_2026",
+  "cluster_id": "IN-Cluster-4",
+  "region": "India",
+  "published_date": "2027-01-01",
+  "license": "CC-BY-4.0",
+  "row_count": 7,
+  "records": [
+    {
+      "competition_tier": "Ranji Trophy League & Knockouts",
+      "window_months": "Oct-Mar",
+      "matches_per_squad": 9,
+      "avg_turnaround_days": 4.2,
+      "fast_bowler_overs_per_week": 34.6,
+      "travel_legs_avg": 5.4
+    },
+    {
+      "competition_tier": "Syed Mushtaq Ali T20",
+      "window_months": "Oct-Nov",
+      "matches_per_squad": 8,
+      "avg_turnaround_days": 1.8,
+      "fast_bowler_overs_per_week": 11.4,
+      "travel_legs_avg": 2.2
+    },
+    {
+      "competition_tier": "Vijay Hazare 50-Over Trophy",
+      "window_months": "Dec-Jan",
+      "matches_per_squad": 8,
+      "avg_turnaround_days": 2.1,
+      "fast_bowler_overs_per_week": 21.8,
+      "travel_legs_avg": 2.6
+    },
+    {
+      "competition_tier": "Indian Premier League Franchise Window",
+      "window_months": "Mar-May",
+      "matches_per_squad": 15,
+      "avg_turnaround_days": 3.4,
+      "fast_bowler_overs_per_week": 14.2,
+      "travel_legs_avg": 7.8
+    },
+    {
+      "competition_tier": "Home Bilateral Test Series",
+      "window_months": "Sep-Mar",
+      "matches_per_squad": 4,
+      "avg_turnaround_days": 4.8,
+      "fast_bowler_overs_per_week": 31.2,
+      "travel_legs_avg": 3.5
+    },
+    {
+      "competition_tier": "Home White-Ball Bilateral Window",
+      "window_months": "Nov-Feb",
+      "matches_per_squad": 6,
+      "avg_turnaround_days": 2.6,
+      "fast_bowler_overs_per_week": 15.6,
+      "travel_legs_avg": 4.9
+    },
+    {
+      "competition_tier": "Overseas SENA Multi-Format Tour",
+      "window_months": "Jun-Aug / Dec-Jan",
+      "matches_per_squad": 8,
+      "avg_turnaround_days": 4.1,
+      "fast_bowler_overs_per_week": 36.4,
+      "travel_legs_avg": 5.1
+    }
+  ]
+}
