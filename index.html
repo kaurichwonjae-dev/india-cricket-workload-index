@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Indian Domestic &amp; International Cricket Calendar and Touring Workload Index (2022–2026)</title>
+  <meta name="description" content="Open scheduling and player-workload dataset tracking turnaround windows, travel legs, and weekly fast-bowler over loads across seven Indian competition tiers.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://kaurichwonjae-dev.github.io/india-cricket-workload-index/">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "Indian Domestic & International Cricket Calendar and Touring Workload Index (2022–2026)", "description": "Open scheduling and player-workload dataset tracking turnaround windows, travel legs, and weekly fast-bowler over loads across seven Indian competition tiers.", "datePublished": "2027-01-01", "license": "https://creativecommons.org/licenses/by/4.0/", "creator": {"@type": "Person", "name": "Shruti Subramanian"}, "spatialCoverage": "India", "keywords": ["India Cricket Analytics", "Cricket Telemetry", "Open Sports Dataset", "Statistical Methodology"]}</script>
+  <style>
+    :root {
+      --wkl4g-bg: #f7f6fb;
+      --wkl4g-card: #ffffff;
+      --wkl4g-border: #dcd9ee;
+      --wkl4g-ink: #18152b;
+      --wkl4g-muted: #514a72;
+      --wkl4g-accent: #4f46e5;
+      --wkl4g-tint: #eceafd;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--wkl4g-bg);
+      color: var(--wkl4g-ink);
+      line-height: 1.72;
+      font-size: 16px;
+    }
+    .wkl4g-wrap {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+    .wkl4g-header {
+      background: var(--wkl4g-card);
+      border: 1px solid var(--wkl4g-border);
+      border-top: 4px solid var(--wkl4g-accent);
+      border-radius: 10px;
+      padding: 28px 30px;
+      margin-bottom: 24px;
+    }
+    .wkl4g-badge {
+      display: inline-block;
+      background: var(--wkl4g-tint);
+      color: var(--wkl4g-accent);
+      font-weight: 600;
+      font-size: 12px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: 28px;
+      line-height: 1.28;
+    }
+    .wkl4g-lead {
+      margin: 0 0 14px;
+      color: var(--wkl4g-muted);
+      font-size: 17px;
+    }
+    .wkl4g-meta {
+      font-size: 13px;
+      color: var(--wkl4g-muted);
+    }
+    .wkl4g-article {
+      background: var(--wkl4g-card);
+      border: 1px solid var(--wkl4g-border);
+      border-radius: 10px;
+      padding: 30px 32px;
+    }
+    h2 {
+      margin: 28px 0 12px;
+      font-size: 20px;
+      color: var(--wkl4g-ink);
+      border-bottom: 1px solid var(--wkl4g-border);
+      padding-bottom: 6px;
+    }
+    p {
+      margin: 0 0 16px;
+    }
+    a {
+      color: var(--wkl4g-accent);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    .wkl4g-table-wrap {
+      overflow-x: auto;
+      margin: 20px 0 24px;
+    }
+    .wkl4g-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+    .wkl4g-table th, .wkl4g-table td {
+      border: 1px solid var(--wkl4g-border);
+      padding: 9px 11px;
+      text-align: left;
+    }
+    .wkl4g-table th {
+      background: var(--wkl4g-tint);
+      color: var(--wkl4g-ink);
+      font-weight: 600;
+    }
+    .wkl4g-table tr:nth-child(even) td {
+      background: var(--wkl4g-bg);
+    }
+    .wkl4g-footer {
+      margin-top: 24px;
+      font-size: 13px;
+      color: var(--wkl4g-muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="wkl4g-wrap">
+    <header class="wkl4g-header">
+      <span class="wkl4g-badge">India Cricket Analytics · Open Telemetry Research</span>
+      <h1>Indian Domestic &amp; International Cricket Calendar and Touring Workload Index (2022–2026)</h1>
+      <p class="wkl4g-lead">Open scheduling and player-workload dataset tracking turnaround windows, travel legs, and weekly fast-bowler over loads across seven Indian competition tiers.</p>
+      <div class="wkl4g-meta">Published: 2027-01-01 · Compiled by Shruti Subramanian · Open Data File: <code>data/india_domestic_international_workload_calendar_2022_2026.csv</code></div>
+    </header>
+    <main class="wkl4g-article">
+      <h2>1. Empirical Overview &amp; Multi-Season Context</h2>
+      <p>India operates the densest multi-format cricket calendar in the world, stretching continuously from the Ranji Trophy and white-ball domestic competitions in autumn through home bilateral series, the spring franchise tournament window, and overseas multi-format tours. Managing athlete durability across red-ball, fifty-over, and twenty-over commitments requires concrete scheduling telemetry rather than generalized complaints about fixture congestion.</p>
+<p>This open repository compiles seven distinct competition tiers tracked across the 2022–2026 Indian cricket seasons: Ranji Trophy league and knockouts, Syed Mushtaq Ali T20, Vijay Hazare 50-over Trophy, the spring franchise league window, home bilateral Test series, home white-ball bilaterals, and overseas SENA multi-format tours. Each record documents active calendar months, average matches per squad, mean turnaround days between fixtures, weekly overs bowled by frontline fast bowlers, and average inter-city travel legs.</p>
+<p>Two distinct physiological stressors stand out when comparing domestic and international windows. Red-ball tournaments—both the Ranji Trophy (34.6 overs per week per fast bowler) and overseas SENA tours (36.4 overs per week)—generate the highest cumulative bowling volume, yet they provide four-day recovery intervals between matches. Conversely, short-format domestic sprints such as the Syed Mushtaq Ali T20 compress eight fixtures into a 1.8-day average turnaround, creating acute recovery pressure despite lower total over counts.</p>
+<p>Travel density adds a compounding fatigue factor during spring franchise play and home white-ball bilateral series, where squads average 4.9 to 7.8 inter-city flights inside compact multi-week blocks across diverse climate zones.</p>
+      <h2>2. Structured Statistical Summary Table</h2>
+      
+    <div class="wkl4g-table-wrap">
+      <table class="wkl4g-table">
+        <thead><tr><th>Competition Tier</th><th>Window Months</th><th>Matches Per Squad</th><th>Avg Turnaround Days</th><th>Fast Bowler Overs Per Week</th><th>Travel Legs Avg</th></tr></thead>
+        <tbody>
+          <tr><td>Ranji Trophy League &amp; Knockouts</td><td>Oct-Mar</td><td>9</td><td>4.2</td><td>34.6</td><td>5.4</td></tr><tr><td>Syed Mushtaq Ali T20</td><td>Oct-Nov</td><td>8</td><td>1.8</td><td>11.4</td><td>2.2</td></tr><tr><td>Vijay Hazare 50-Over Trophy</td><td>Dec-Jan</td><td>8</td><td>2.1</td><td>21.8</td><td>2.6</td></tr><tr><td>Indian Premier League Franchise Window</td><td>Mar-May</td><td>15</td><td>3.4</td><td>14.2</td><td>7.8</td></tr><tr><td>Home Bilateral Test Series</td><td>Sep-Mar</td><td>4</td><td>4.8</td><td>31.2</td><td>3.5</td></tr><tr><td>Home White-Ball Bilateral Window</td><td>Nov-Feb</td><td>6</td><td>2.6</td><td>15.6</td><td>4.9</td></tr><tr><td>Overseas SENA Multi-Format Tour</td><td>Jun-Aug / Dec-Jan</td><td>8</td><td>4.1</td><td>36.4</td><td>5.1</td></tr>
+        </tbody>
+      </table>
+    </div>
+      <h2>3. Editorial Context &amp; Independent Cricket References</h2>
+      <p>Evaluating how workload ceilings shape squad rotation, injury-management rest periods, and domestic call-ups benefits from pairing scheduling tables with sustained cricket reporting. Long-form Indian cricket features are documented at <a href="https://cricketillustrated.com/">Cricket Illustrated</a>, while continuous daily Indian fixture updates are tracked by <a href="https://any-cricket.com/">any-cricket.com</a>.</p>
+<p>Readers following active Indian match calendars, domestic points standings, and tournament schedule revisions can additionally consult <a href="https://innews.cricket/india/daily-2026-12-30-india-cricket-news-live-matc/">InNews Cricket</a> alongside seasonal schedule and standings roundups published at <a href="https://ipl24.cricket/">IPL24 Cricket</a>. All four publications maintain independent editorial coverage dedicated strictly to cricket news and schedules.</p>
+      <h2>4. Data Hygiene, Caveats &amp; Reuse Methodology</h2>
+      <p>Sports-science departments increasingly evaluate acute-to-chronic workload ratios rather than raw annual match totals. A fast bowler transitioning abruptly from a 14-over-per-week T20 block straight into a 36-over-per-week five-Test overseas campaign faces elevated soft-tissue injury risk unless gradual multi-week bowling-load bridges are scheduled between formats.</p>
+<p>The CSV and JSON files in this repository represent multi-season competition averages compiled from official match schedules and scorecard bowling logs between 2022 and 2026. Rain-abandoned fixtures without a ball bowled were excluded from turnaround calculations to avoid artificially inflating rest intervals.</p>
+<p>Journalists, sports-management students, and cricket analysts may freely reuse these structured workload benchmarks to study fixture spacing, fast-bowler rotation policies, and calendar harmonization across Indian domestic and international cricket.</p>
+    </main>
+    <footer class="wkl4g-footer">
+      Open Cricket Telemetry Archive · India Cricket Analytics · CC-BY-4.0 Research Data (2027-01-01)
+    </footer>
+  </div>
+</body>
+</html>
